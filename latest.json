@@ -1,7 +1,7 @@
 ﻿{
-    "generatedAt":  "2026-11-29 00:26",
+    "generatedAt":  "2026-11-30 00:23",
     "dashboardTitle":  "dashboard",
-    "dashboardDate":  "2026-11-29",
+    "dashboardDate":  "2026-11-30",
     "civilOil":  {
                      "source":  "Autohome Chengdu Oil",
                      "sourceUrl":  "https://www.autohome.com.cn/oil/510100.html",
@@ -153,8 +153,8 @@
                         "priceText":  "90.697 USD/barrel",
                         "subText":  "global crude benchmark.",
                         "view":  {
-                                     "label":  "trend weak",
-                                     "direction":  "down"
+                                     "label":  "trend mixed",
+                                     "direction":  "flat"
                                  },
                         "trends":  [
                                        {
@@ -164,8 +164,8 @@
                                        },
                                        {
                                            "label":  "7d",
-                                           "changePct":  -1.93,
-                                           "direction":  "down"
+                                           "changePct":  4.61,
+                                           "direction":  "up"
                                        },
                                        {
                                            "label":  "1m",
@@ -190,7 +190,7 @@
                                        },
                                        {
                                            "label":  "7d",
-                                           "changePct":  -1.18,
+                                           "changePct":  -0.34,
                                            "direction":  "down"
                                        },
                                        {
@@ -513,7 +513,7 @@
                     },
                     {
                         "title":  "brent",
-                        "text":  "brent：整体偏弱；当日持平，近7日下跌，近1月下跌。"
+                        "text":  "brent：震荡为主；当日持平，近7日上涨，近1月下跌。"
                     },
                     {
                         "title":  "shanghai-crude",
