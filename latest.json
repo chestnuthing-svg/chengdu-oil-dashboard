@@ -1,7 +1,7 @@
 ﻿{
-    "generatedAt":  "2026-12-01 12:00",
+    "generatedAt":  "2026-12-02 12:00",
     "dashboardTitle":  "dashboard",
-    "dashboardDate":  "2026-12-01",
+    "dashboardDate":  "2026-12-02",
     "civilOil":  {
                      "source":  "Autohome Chengdu Oil",
                      "sourceUrl":  "https://www.autohome.com.cn/oil/510100.html",
@@ -87,12 +87,12 @@
                  },
     "brent":  {
                   "latest":  {
-                                 "price":  92.105
+                                 "price":  95.075
                              }
               },
     "domestic":  {
                      "latest":  {
-                                    "price":  596.9
+                                    "price":  622.6
                                 }
                  },
     "metrics":  [
@@ -150,7 +150,7 @@
                     },
                     {
                         "kicker":  "brent",
-                        "priceText":  "92.105 USD/barrel",
+                        "priceText":  "95.075 USD/barrel",
                         "subText":  "global crude benchmark.",
                         "view":  {
                                      "label":  "trend mixed",
@@ -159,24 +159,24 @@
                         "trends":  [
                                        {
                                            "label":  "day",
-                                           "changePct":  1.64,
+                                           "changePct":  0.33,
                                            "direction":  "up"
                                        },
                                        {
                                            "label":  "7d",
-                                           "changePct":  4.25,
+                                           "changePct":  4.82,
                                            "direction":  "up"
                                        },
                                        {
                                            "label":  "1m",
-                                           "changePct":  -18.78,
+                                           "changePct":  -8.73,
                                            "direction":  "down"
                                        }
                                    ]
                     },
                     {
                         "kicker":  "shanghai-crude",
-                        "priceText":  "596.900 CNY/barrel",
+                        "priceText":  "622.600 CNY/barrel",
                         "subText":  "domestic market proxy.",
                         "view":  {
                                      "label":  "trend mixed",
@@ -185,17 +185,17 @@
                         "trends":  [
                                        {
                                            "label":  "day",
-                                           "changePct":  -0.2,
-                                           "direction":  "flat"
+                                           "changePct":  2.88,
+                                           "direction":  "up"
                                        },
                                        {
                                            "label":  "7d",
-                                           "changePct":  4.52,
+                                           "changePct":  8.5,
                                            "direction":  "up"
                                        },
                                        {
                                            "label":  "1m",
-                                           "changePct":  -19.6,
+                                           "changePct":  -14.65,
                                            "direction":  "down"
                                        }
                                    ]
@@ -258,10 +258,6 @@
                    {
                        "title":  "brent",
                        "points":  [
-                                      {
-                                          "label":  "10-21",
-                                          "value":  109.9
-                                      },
                                       {
                                           "label":  "10-22",
                                           "value":  112.96
@@ -376,17 +372,17 @@
                                       },
                                       {
                                           "label":  "12-01",
-                                          "value":  92.03
+                                          "value":  94.76
+                                      },
+                                      {
+                                          "label":  "12-02",
+                                          "value":  95.01
                                       }
                                   ]
                    },
                    {
                        "title":  "shanghai-crude",
                        "points":  [
-                                      {
-                                          "label":  "10-20",
-                                          "value":  727.2
-                                      },
                                       {
                                           "label":  "10-21",
                                           "value":  716.5
@@ -502,6 +498,10 @@
                                       {
                                           "label":  "11-30",
                                           "value":  598.1
+                                      },
+                                      {
+                                          "label":  "12-01",
+                                          "value":  605.2
                                       }
                                   ]
                    }
@@ -517,7 +517,7 @@
                     },
                     {
                         "title":  "shanghai-crude",
-                        "text":  "shanghai crude：震荡为主；当日持平，近7日上涨，近1月下跌。"
+                        "text":  "shanghai crude：震荡为主；当日上涨，近7日上涨，近1月下跌。"
                     }
                 ]
 }
