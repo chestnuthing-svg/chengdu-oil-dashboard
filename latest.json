@@ -1,7 +1,7 @@
 ﻿{
-    "generatedAt":  "2026-12-19 13:33",
+    "generatedAt":  "2026-12-20 13:16",
     "dashboardTitle":  "dashboard",
-    "dashboardDate":  "2026-12-19",
+    "dashboardDate":  "2026-12-20",
     "civilOil":  {
                      "source":  "Autohome Chengdu Oil",
                      "sourceUrl":  "https://www.autohome.com.cn/oil/510100.html",
@@ -169,7 +169,7 @@
                                        },
                                        {
                                            "label":  "1m",
-                                           "changePct":  -4.59,
+                                           "changePct":  -4.49,
                                            "direction":  "down"
                                        }
                                    ]
@@ -179,8 +179,8 @@
                         "priceText":  "587.300 CNY/barrel",
                         "subText":  "domestic market proxy.",
                         "view":  {
-                                     "label":  "trend strong",
-                                     "direction":  "up"
+                                     "label":  "trend mixed",
+                                     "direction":  "flat"
                                  },
                         "trends":  [
                                        {
@@ -195,8 +195,8 @@
                                        },
                                        {
                                            "label":  "1m",
-                                           "changePct":  0.24,
-                                           "direction":  "up"
+                                           "changePct":  -0.63,
+                                           "direction":  "down"
                                        }
                                    ]
                     }
@@ -517,7 +517,7 @@
                     },
                     {
                         "title":  "shanghai-crude",
-                        "text":  "shanghai crude：整体偏强；当日上涨，近7日上涨，近1月上涨。"
+                        "text":  "shanghai crude：震荡为主；当日上涨，近7日上涨，近1月下跌。"
                     }
                 ]
 }
