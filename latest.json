@@ -1,25 +1,18 @@
 ﻿{
-    "generatedAt":  "2026-12-24 12:00",
+    "generatedAt":  "2026-12-25 12:00",
     "dashboardTitle":  "dashboard",
-    "dashboardDate":  "2026-12-24",
+    "dashboardDate":  "2026-12-25",
     "civilOil":  {
                      "source":  "Autohome Chengdu Oil",
                      "sourceUrl":  "https://www.autohome.com.cn/oil/510100.html",
                      "latest":  {
-                                    "date":  "2026-11-28",
-                                    "oil92":  8.11,
-                                    "oil95":  8.67,
+                                    "date":  "2026-12-25",
+                                    "oil92":  7.89,
+                                    "oil95":  8.43,
                                     "oil98":  11.37,
-                                    "diesel0":  7.73
+                                    "diesel0":  7.5
                                 },
                      "history":  [
-                                     {
-                                         "date":  "2026-07-04",
-                                         "oil92":  7.28,
-                                         "oil95":  7.78,
-                                         "oil98":  11.37,
-                                         "diesel0":  6.88
-                                     },
                                      {
                                          "date":  "2026-07-18",
                                          "oil92":  7.52,
@@ -82,101 +75,108 @@
                                          "oil95":  8.67,
                                          "oil98":  11.37,
                                          "diesel0":  7.73
+                                     },
+                                     {
+                                         "date":  "2026-12-25",
+                                         "oil92":  7.89,
+                                         "oil95":  8.43,
+                                         "oil98":  11.37,
+                                         "diesel0":  7.5
                                      }
                                  ]
                  },
     "brent":  {
                   "latest":  {
-                                 "price":  87.898
+                                 "price":  87.908
                              }
               },
     "domestic":  {
                      "latest":  {
-                                    "price":  570.2
+                                    "price":  568.2
                                 }
                  },
     "metrics":  [
                     {
                         "kicker":  "chengdu-92",
-                        "priceText":  "8.11 CNY/L",
+                        "priceText":  "7.89 CNY/L",
                         "subText":  "retail price closest to daily refueling.",
                         "view":  {
-                                     "label":  "trend mixed",
-                                     "direction":  "flat"
+                                     "label":  "trend weak",
+                                     "direction":  "down"
                                  },
                         "trends":  [
                                        {
                                            "label":  "day",
-                                           "changePct":  0,
-                                           "direction":  "flat"
+                                           "changePct":  -2.71,
+                                           "direction":  "down"
                                        },
                                        {
                                            "label":  "7d",
-                                           "changePct":  0,
-                                           "direction":  "flat"
+                                           "changePct":  -2.71,
+                                           "direction":  "down"
                                        },
                                        {
                                            "label":  "1m",
-                                           "changePct":  -4.14,
+                                           "changePct":  -6.74,
                                            "direction":  "down"
                                        }
                                    ]
                     },
                     {
                         "kicker":  "chengdu-95",
-                        "priceText":  "8.67 CNY/L",
+                        "priceText":  "8.43 CNY/L",
                         "subText":  "common premium retail fuel.",
                         "view":  {
-                                     "label":  "trend mixed",
-                                     "direction":  "flat"
+                                     "label":  "trend weak",
+                                     "direction":  "down"
                                  },
                         "trends":  [
                                        {
                                            "label":  "day",
-                                           "changePct":  0,
-                                           "direction":  "flat"
+                                           "changePct":  -2.77,
+                                           "direction":  "down"
                                        },
                                        {
                                            "label":  "7d",
-                                           "changePct":  0,
-                                           "direction":  "flat"
+                                           "changePct":  -2.77,
+                                           "direction":  "down"
                                        },
                                        {
                                            "label":  "1m",
-                                           "changePct":  -4.09,
+                                           "changePct":  -6.75,
                                            "direction":  "down"
                                        }
                                    ]
                     },
                     {
                         "kicker":  "brent",
-                        "priceText":  "87.898 USD/barrel",
+                        "priceText":  "87.908 USD/barrel",
                         "subText":  "global crude benchmark.",
                         "view":  {
-                                     "label":  "trend mixed",
-                                     "direction":  "flat"
+                                     "label":  "trend weak",
+                                     "direction":  "down"
                                  },
                         "trends":  [
                                        {
                                            "label":  "day",
-                                           "changePct":  -0.41,
-                                           "direction":  "down"
+                                           "changePct":  -0.07,
+                                           "direction":  "flat"
                                        },
                                        {
                                            "label":  "7d",
-                                           "changePct":  0.43,
-                                           "direction":  "up"
+                                           "changePct":  -0.4,
+                                           "direction":  "down"
                                        },
                                        {
                                            "label":  "1m",
-                                           "changePct":  -0.51,
+                                           "changePct":  -3.08,
                                            "direction":  "down"
                                        }
                                    ]
                     },
                     {
                         "kicker":  "shanghai-crude",
-                        "priceText":  "570.200 CNY/barrel",
+                        "priceText":  "568.200 CNY/barrel",
                         "subText":  "domestic market proxy.",
                         "view":  {
                                      "label":  "trend weak",
@@ -185,18 +185,18 @@
                         "trends":  [
                                        {
                                            "label":  "day",
-                                           "changePct":  -2.86,
-                                           "direction":  "down"
+                                           "changePct":  0.04,
+                                           "direction":  "flat"
                                        },
                                        {
                                            "label":  "7d",
-                                           "changePct":  -1.57,
+                                           "changePct":  -2.44,
                                            "direction":  "down"
                                        },
                                        {
                                            "label":  "1m",
-                                           "changePct":  -0.16,
-                                           "direction":  "flat"
+                                           "changePct":  -0.98,
+                                           "direction":  "down"
                                        }
                                    ]
                     }
@@ -205,10 +205,6 @@
                    {
                        "title":  "chengdu-92",
                        "points":  [
-                                      {
-                                          "label":  "06-06",
-                                          "value":  8.45
-                                      },
                                       {
                                           "label":  "06-19",
                                           "value":  8.04
@@ -252,6 +248,10 @@
                                       {
                                           "label":  "11-28",
                                           "value":  8.11
+                                      },
+                                      {
+                                          "label":  "12-25",
+                                          "value":  7.89
                                       }
                                   ]
                    },
@@ -376,17 +376,13 @@
                                       },
                                       {
                                           "label":  "12-24",
-                                          "value":  88.07
+                                          "value":  87.97
                                       }
                                   ]
                    },
                    {
                        "title":  "shanghai-crude",
                        "points":  [
-                                      {
-                                          "label":  "11-12",
-                                          "value":  599.9
-                                      },
                                       {
                                           "label":  "11-13",
                                           "value":  625.5
@@ -502,6 +498,10 @@
                                       {
                                           "label":  "12-23",
                                           "value":  587
+                                      },
+                                      {
+                                          "label":  "12-24",
+                                          "value":  568
                                       }
                                   ]
                    }
@@ -509,15 +509,15 @@
     "signals":  [
                     {
                         "title":  "chengdu-retail",
-                        "text":  "chengdu retail：震荡为主；当日持平，近7日持平，近1月下跌。"
+                        "text":  "chengdu retail：整体偏弱；当日下跌，近7日下跌，近1月下跌。"
                     },
                     {
                         "title":  "brent",
-                        "text":  "brent：震荡为主；当日下跌，近7日上涨，近1月下跌。"
+                        "text":  "brent：整体偏弱；当日持平，近7日下跌，近1月下跌。"
                     },
                     {
                         "title":  "shanghai-crude",
-                        "text":  "shanghai crude：整体偏弱；当日下跌，近7日下跌，近1月持平。"
+                        "text":  "shanghai crude：整体偏弱；当日持平，近7日下跌，近1月下跌。"
                     }
                 ]
 }
