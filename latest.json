@@ -1,7 +1,7 @@
 ﻿{
-    "generatedAt":  "2026-12-26 14:04",
+    "generatedAt":  "2026-12-27 13:29",
     "dashboardTitle":  "dashboard",
-    "dashboardDate":  "2026-12-26",
+    "dashboardDate":  "2026-12-27",
     "civilOil":  {
                      "source":  "Autohome Chengdu Oil",
                      "sourceUrl":  "https://www.autohome.com.cn/oil/510100.html",
@@ -169,7 +169,7 @@
                                        },
                                        {
                                            "label":  "1m",
-                                           "changePct":  -4.14,
+                                           "changePct":  -3.12,
                                            "direction":  "down"
                                        }
                                    ]
@@ -195,7 +195,7 @@
                                        },
                                        {
                                            "label":  "1m",
-                                           "changePct":  -3.42,
+                                           "changePct":  -4.88,
                                            "direction":  "down"
                                        }
                                    ]
